@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Sharanya.<br>I’m a 3rd-year B.Tech student at Bharat Institute of Engineering and Technology.<br>I have a foundation in Java and HTML.<br>I’m currently developing skills in Data Analytics.<br>I’m focused on building practical projects and strengthening problem-solving abilities.<br>Interested in learning, improving, and applying technology to real-world problems.
+Hi, I’m Sharanya.<br>I’m a 4th-year B.Tech student at Bharat Institute of Engineering and Technology.<br>I have a foundation in Java and HTML.<br>I’m currently developing skills in Data Analytics.<br>I’m focused on building practical projects and strengthening problem-solving abilities.<br>Interested in learning, improving, and applying technology to real-world problems.
 
 
 ## 🌐 Socials:
